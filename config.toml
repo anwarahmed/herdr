@@ -99,3 +99,10 @@ tab_bar_right = [{ type = "zoom" }, { type = "hostname" }]
 # the basename of the pane cwd. This is what Hyprland shows in the group bar,
 # and it resolves on the server so remote sessions name the remote host.
 window_title = "{hostname}: {workspace}"
+
+[update]
+# The package manager updates herdr: pacman on Omarchy (via `omarchy update`),
+# Homebrew on the Macs. herdr's own check would only nag about a version to
+# fetch with `herdr update`, which installs a second copy outside of them.
+# Omarchy 4.6 added this line; it won't re-add it once [update] exists.
+version_check = false
